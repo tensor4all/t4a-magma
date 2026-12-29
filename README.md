@@ -25,7 +25,11 @@ fn apply<E>(mut submit: impl FnMut(Gemm, f64, f64) -> Result<(), E>) -> Result<(
 }
 ```
 
-For future hybrid routines, pass the caller's CPU execution budget through to the CPU provider. Never change process-wide OpenMP or BLAS settings. Keep any upstream MAGMA comparison executable in a separate process.
+## CPU execution with threadteam
+
+All CPU-side numerical work, including CPU phases of hybrid CPU/GPU routines, must use the caller's `threadteam` execution context. Pass the caller's `threadteam::Exec` through to CPU providers and respect its sequential or parallel execution budget. Only `threadteam` may schedule CPU tasks. Never create a private thread pool, enable independent BLAS or OpenMP parallelism, or change process-wide thread settings.
+
+Keep any upstream MAGMA comparison executable in a separate process.
 
 ## Verification
 
