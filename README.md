@@ -35,4 +35,4 @@ Keep any upstream MAGMA comparison executable in a separate process.
 
 Run `cargo test --locked` and `cargo clippy --all-targets -- -D warnings`. The CPU test interprets the submitted GEMMs and compares their results with explicit dense block reflectors. GPU parity, performance and differential tests against upstream MAGMA remain open.
 
-Preserve the pinned source link, original authors and [BSD license](LICENSE) for each port. Check file-specific notices before importing further routines.
+Preserve the pinned source link, original authors and BSD license in `LICENSE` for each port. Check file-specific notices before importing further routines.
