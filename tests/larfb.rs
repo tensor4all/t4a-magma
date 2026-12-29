@@ -1,5 +1,5 @@
-use magma_rs::{zlarfb_gemm_batched, Matrix::*, Op, Side};
 use num_complex::Complex64 as Z;
+use t4a_magma::{zlarfb_gemm_batched, Matrix::*, Op, Side};
 type Mat = Vec<Vec<Z>>;
 
 fn make(m: usize, n: usize, f: impl Fn(usize, usize) -> Z) -> Mat {

@@ -1,5 +1,5 @@
 [package]
-name = "magma-rs"
+name = "t4a-magma"
 version = "0.1.0"
 edition = "2021"
 description = "Rust port of MAGMA algorithms with caller-owned execution resources"

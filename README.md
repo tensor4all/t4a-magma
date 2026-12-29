@@ -1,6 +1,6 @@
-# magma-rs
+# t4a-magma
 
-An incremental Rust port of [MAGMA v2.10.0](https://github.com/icl-utk-edu/magma/tree/752e63cfb102e5de7e31cb9f2e35db7ed0842be4). Preserve the upstream algorithms, workspace layouts and order of operations. Document the supported subset of each routine. The crate has no runtime dependencies, MAGMA FFI, thread pool or global thread settings.
+Tensor4all maintains this unofficial, independent Rust port of [MAGMA v2.10.0](https://github.com/icl-utk-edu/magma/tree/752e63cfb102e5de7e31cb9f2e35db7ed0842be4). Preserve the upstream algorithms, workspace layouts and order of operations. Document the supported subset of each routine. The crate has no runtime dependencies, MAGMA FFI, thread pool or global thread settings.
 
 ## Port inventory
 
@@ -12,10 +12,10 @@ No rowwise storage, C ABI, GPU adapter or other factorization drivers are implem
 
 ## Calling from tlinalg-gpu
 
-The dependency direction is `tlinalg-gpu → magma-rs`. Add an explicit adapter in the consumer only when a routine is needed. Keep existing vendor and SymTN entry points independent. The adapter owns device selection, buffer bounds, pointer arrays, offsets, leading dimensions, scratch and stream lifetime. Bind the five matrix roles once and submit the three complex-double GEMMs on the same stream. Use (alpha, beta) = (1, 0) for scratch and (−1, 1) for C. Retain all buffers until queued work completes, including on partial submission failure.
+The dependency direction is `tlinalg-gpu → t4a-magma`. Add an explicit adapter in the consumer only when a routine is needed. Keep existing vendor and SymTN entry points independent. The adapter owns device selection, buffer bounds, pointer arrays, offsets, leading dimensions, scratch and stream lifetime. Bind the five matrix roles once and submit the three complex-double GEMMs on the same stream. Use (alpha, beta) = (1, 0) for scratch and (−1, 1) for C. Retain all buffers until queued work completes, including on partial submission failure.
 
 ```rust
-use magma_rs::{zlarfb_gemm_batched, Gemm, Matrix, Op, Side};
+use t4a_magma::{zlarfb_gemm_batched, Gemm, Matrix, Op, Side};
 
 fn apply<E>(mut submit: impl FnMut(Gemm, f64, f64) -> Result<(), E>) -> Result<(), E> {
     zlarfb_gemm_batched(Side::Left, Op::H, [128, 64, 8], 16, |g| {
