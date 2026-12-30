@@ -6,5 +6,13 @@ description = "Rust port of MAGMA algorithms with caller-owned execution resourc
 license = "BSD-3-Clause"
 publish = false
 
+[features]
+cpu = ["dep:threadteam", "dep:colmat", "dep:tcontract-exec"]
+
+[dependencies]
+threadteam = { version = "0.7.5", optional = true }
+colmat = { version = "0.37.1", default-features = false, features = ["std", "threadteam", "linalg"], optional = true }
+tcontract-exec = { version = "0.18.0", features = ["faer"], optional = true }
+
 [dev-dependencies]
 num-complex = "0.4"
