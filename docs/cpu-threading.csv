@@ -1,0 +1,61 @@
+source,markers
+control/magma_threadsetting.cpp,openmp settings
+control/magma_winthread.cpp,spawn
+control/thread_queue.cpp,spawn
+interface_cuda/interface.cpp,openmp
+magmablas/blas_cbatched.cpp,openmp settings
+magmablas/blas_dbatched.cpp,openmp settings
+magmablas/blas_sbatched.cpp,openmp settings
+magmablas/blas_zbatched.cpp,openmp settings
+src/cbulge_back.cpp,spawn settings
+src/cbulge_back_m.cpp,spawn settings
+src/chetrd.cpp,settings
+src/chetrd_hb2st.cpp,spawn settings
+src/chetrd_he2hb.cpp,settings
+src/chetrd_he2hb_mgpu.cpp,settings
+src/chetrd_mgpu.cpp,settings
+src/ctrevc3_mt.cpp,settings
+src/dbulge_back.cpp,spawn settings
+src/dbulge_back_m.cpp,spawn settings
+src/dlaex3.cpp,openmp
+src/dlaex3_m.cpp,openmp
+src/dsytrd.cpp,settings
+src/dsytrd_mgpu.cpp,settings
+src/dsytrd_sb2st.cpp,spawn settings
+src/dsytrd_sy2sb.cpp,settings
+src/dsytrd_sy2sb_mgpu.cpp,settings
+src/dtrevc3_mt.cpp,settings
+src/sbulge_back.cpp,spawn settings
+src/sbulge_back_m.cpp,spawn settings
+src/slaex3.cpp,openmp
+src/slaex3_m.cpp,openmp
+src/ssytrd.cpp,settings
+src/ssytrd_mgpu.cpp,settings
+src/ssytrd_sb2st.cpp,spawn settings
+src/ssytrd_sy2sb.cpp,settings
+src/ssytrd_sy2sb_mgpu.cpp,settings
+src/strevc3_mt.cpp,settings
+src/zbulge_back.cpp,spawn settings
+src/zbulge_back_m.cpp,spawn settings
+src/zhetrd.cpp,settings
+src/zhetrd_hb2st.cpp,spawn settings
+src/zhetrd_he2hb.cpp,settings
+src/zhetrd_he2hb_mgpu.cpp,settings
+src/zhetrd_mgpu.cpp,settings
+src/ztrevc3_mt.cpp,settings
+sparse/control/magma_cmatrix_tools.cpp,openmp
+sparse/control/magma_cmdiagdom.cpp,openmp
+sparse/control/magma_cmtransfer.cpp,openmp
+sparse/control/magma_csort.cpp,openmp
+sparse/control/magma_dmatrix_tools.cpp,openmp
+sparse/control/magma_dmdiagdom.cpp,openmp
+sparse/control/magma_dmtransfer.cpp,openmp
+sparse/control/magma_dsort.cpp,openmp
+sparse/control/magma_smatrix_tools.cpp,openmp
+sparse/control/magma_smdiagdom.cpp,openmp
+sparse/control/magma_smtransfer.cpp,openmp
+sparse/control/magma_ssort.cpp,openmp
+sparse/control/magma_zmatrix_tools.cpp,openmp
+sparse/control/magma_zmdiagdom.cpp,openmp
+sparse/control/magma_zmtransfer.cpp,openmp
+sparse/control/magma_zsort.cpp,openmp

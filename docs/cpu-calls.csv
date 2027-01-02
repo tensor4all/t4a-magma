@@ -1,0 +1,348 @@
+interface,symbol,sources
+blasf77,caxpy,magmablas/chemv_mgpu.cu src/cgglse.cpp src/clabrd_gpu.cpp src/clahr2.cpp src/clahr2_m.cpp src/clatrd.cpp src/clatrd2.cpp src/clatrd_mgpu.cpp src/clatrsd.cpp src/core_clarfy.cpp
+blasf77,ccopy,src/cgegqr_gpu.cpp src/cgglse.cpp src/cheevdx_2stage.cpp src/cheevdx_2stage_m.cpp src/clahr2.cpp src/clahr2_m.cpp src/ctrevc3.cpp src/ctrevc3_mt.cpp
+blasf77,cgemm,magmablas/blas_cbatched.cpp src/cgesdd.cpp src/cgesvd.cpp src/cgetrf_nopiv.cpp src/chetrf_nopiv_cpu.cpp src/claqps.cpp src/csytrf_nopiv_cpu.cpp src/ctrevc3.cpp src/ctrevc3_mt.cpp
+blasf77,cgemv,src/cgglse.cpp src/clabrd_gpu.cpp src/clahr2.cpp src/clahr2_m.cpp src/claqps.cpp src/clatrd.cpp src/clatrd2.cpp src/clatrd_mgpu.cpp src/ctrevc3.cpp src/ctrevc3_mt.cpp
+blasf77,cgeru,src/cgetf2_nopiv.cpp
+blasf77,chemm,magmablas/blas_cbatched.cpp
+blasf77,chemv,src/core_clarfy.cpp
+blasf77,cher,src/chetrf_nopiv_cpu.cpp
+blasf77,cher2,src/core_clarfy.cpp
+blasf77,cher2k,magmablas/blas_cbatched.cpp
+blasf77,cherk,magmablas/blas_cbatched.cpp
+blasf77,cscal,magmablas/chemv_mgpu.cu src/cgeev.cpp src/cgeev_m.cpp src/cgetf2_nopiv.cpp src/clabrd_gpu.cpp src/clatrd.cpp src/clatrd2.cpp src/clatrd_mgpu.cpp src/csytrf_nopiv_cpu.cpp
+blasf77,csscal,src/cgeev.cpp src/cgeev_m.cpp src/chetrf_nopiv_cpu.cpp src/clatrsd.cpp src/ctrevc3.cpp src/ctrevc3_mt.cpp
+blasf77,cswap,src/cgeqp3.cpp src/cgeqp3_gpu.cpp src/cheevr.cpp src/cheevx.cpp src/claqps.cpp
+blasf77,ctrmm,magmablas/blas_cbatched.cpp src/cgegqr_gpu.cpp
+blasf77,ctrmv,src/cgglse.cpp src/clahr2.cpp src/clahr2_m.cpp
+blasf77,ctrsm,magmablas/blas_cbatched.cpp src/cgels.cpp src/cgeqrs_gpu.cpp src/cgetrf_nopiv.cpp src/chetrf_nopiv_cpu.cpp src/csytrf_nopiv_cpu.cpp
+blasf77,ctrsv,src/cgeqrs_gpu.cpp src/cgglse.cpp
+blasf77,daxpy,magmablas/dsymv_mgpu.cu src/core_dlarfy.cpp src/dgglse.cpp src/dlabrd_gpu.cpp src/dlahr2.cpp src/dlahr2_m.cpp src/dlaqtrsd.cpp src/dlatrd.cpp src/dlatrd2.cpp src/dlatrd_mgpu.cpp src/dsidi.cpp
+blasf77,dcopy,src/dgegqr_gpu.cpp src/dgglse.cpp src/dlaex0.cpp src/dlaex0_m.cpp src/dlaex1.cpp src/dlaex1_m.cpp src/dlaex3.cpp src/dlaex3_m.cpp src/dlahr2.cpp src/dlahr2_m.cpp src/dsidi.cpp src/dsyevdx_2stage.cpp src/dsyevdx_2stage_m.cpp src/dtrevc3.cpp src/dtrevc3_mt.cpp src/zheevr.cpp src/zheevr_gpu.cpp src/zheevx.cpp src/zheevx_gpu.cpp
+blasf77,ddot,src/dsidi.cpp
+blasf77,dgemm,magmablas/blas_dbatched.cpp src/dgesdd.cpp src/dgesvd.cpp src/dgetrf_nopiv.cpp src/dlaex3.cpp src/dlaex3_m.cpp src/dlaqps.cpp src/dsytrf_nopiv_cpu.cpp src/dtrevc3.cpp src/dtrevc3_mt.cpp
+blasf77,dgemv,src/dgglse.cpp src/dlabrd_gpu.cpp src/dlahr2.cpp src/dlahr2_m.cpp src/dlaqps.cpp src/dlatrd.cpp src/dlatrd2.cpp src/dlatrd_mgpu.cpp src/dtrevc3.cpp src/dtrevc3_mt.cpp
+blasf77,dger,src/dgetf2_nopiv.cpp
+blasf77,drot,src/dgeev.cpp src/dgeev_m.cpp
+blasf77,dscal,magmablas/dsymv_mgpu.cu src/dgeev.cpp src/dgeev_m.cpp src/dgetf2_nopiv.cpp src/dlabrd_gpu.cpp src/dlaqtrsd.cpp src/dlatrd.cpp src/dlatrd2.cpp src/dlatrd_mgpu.cpp src/dsyevd.cpp src/dsyevd_gpu.cpp src/dsyevd_m.cpp src/dsyevdx.cpp src/dsyevdx_2stage.cpp src/dsyevdx_2stage_m.cpp src/dsyevdx_gpu.cpp src/dsyevdx_m.cpp src/dsytrf_nopiv_cpu.cpp src/dtrevc3.cpp src/dtrevc3_mt.cpp src/zheevd.cpp src/zheevd_gpu.cpp src/zheevd_m.cpp src/zheevdx.cpp src/zheevdx_2stage.cpp src/zheevdx_2stage_m.cpp src/zheevdx_gpu.cpp src/zheevdx_m.cpp src/zheevr.cpp src/zheevr_gpu.cpp src/zheevx.cpp src/zheevx_gpu.cpp src/zlatrsd.cpp
+blasf77,dswap,src/dgeqp3.cpp src/dgeqp3_gpu.cpp src/dlaqps.cpp src/dsidi.cpp src/dstedx.cpp src/dstedx_m.cpp
+blasf77,dsymm,magmablas/blas_dbatched.cpp
+blasf77,dsymv,src/core_dlarfy.cpp
+blasf77,dsyr,src/dsytrf_nopiv_cpu.cpp
+blasf77,dsyr2,src/core_dlarfy.cpp
+blasf77,dsyr2k,magmablas/blas_dbatched.cpp
+blasf77,dsyrk,magmablas/blas_dbatched.cpp
+blasf77,dtrmm,magmablas/blas_dbatched.cpp src/dgegqr_gpu.cpp
+blasf77,dtrmv,src/dgglse.cpp src/dlahr2.cpp src/dlahr2_m.cpp
+blasf77,dtrsm,magmablas/blas_dbatched.cpp src/dgels.cpp src/dgeqrs_gpu.cpp src/dgetrf_nopiv.cpp src/dsytrf_nopiv_cpu.cpp
+blasf77,dtrsv,src/dgeqrs_gpu.cpp src/dgglse.cpp
+blasf77,icamax,src/clatrsd.cpp src/ctrevc3.cpp src/ctrevc3_mt.cpp
+blasf77,idamax,src/dgeev.cpp src/dgeev_m.cpp src/dlaqps.cpp src/dtrevc3.cpp src/dtrevc3_mt.cpp src/zgeev.cpp src/zgeev_m.cpp src/zlaqps.cpp src/zlatrsd.cpp
+blasf77,isamax,src/cgeev.cpp src/cgeev_m.cpp src/claqps.cpp src/clatrsd.cpp src/sgeev.cpp src/sgeev_m.cpp src/slaqps.cpp src/strevc3.cpp src/strevc3_mt.cpp
+blasf77,izamax,src/zlatrsd.cpp src/ztrevc3.cpp src/ztrevc3_mt.cpp
+blasf77,saxpy,magmablas/ssymv_mgpu.cu src/core_slarfy.cpp src/sgglse.cpp src/slabrd_gpu.cpp src/slahr2.cpp src/slahr2_m.cpp src/slaqtrsd.cpp src/slatrd.cpp src/slatrd2.cpp src/slatrd_mgpu.cpp src/ssidi.cpp
+blasf77,scopy,src/cheevr.cpp src/cheevr_gpu.cpp src/cheevx.cpp src/cheevx_gpu.cpp src/sgegqr_gpu.cpp src/sgglse.cpp src/slaex0.cpp src/slaex0_m.cpp src/slaex1.cpp src/slaex1_m.cpp src/slaex3.cpp src/slaex3_m.cpp src/slahr2.cpp src/slahr2_m.cpp src/ssidi.cpp src/ssyevdx_2stage.cpp src/ssyevdx_2stage_m.cpp src/strevc3.cpp src/strevc3_mt.cpp
+blasf77,sdot,src/dsidi.cpp src/ssidi.cpp
+blasf77,sgemm,magmablas/blas_sbatched.cpp src/sgesdd.cpp src/sgesvd.cpp src/sgetrf_nopiv.cpp src/slaex3.cpp src/slaex3_m.cpp src/slaqps.cpp src/ssytrf_nopiv_cpu.cpp src/strevc3.cpp src/strevc3_mt.cpp
+blasf77,sgemv,src/sgglse.cpp src/slabrd_gpu.cpp src/slahr2.cpp src/slahr2_m.cpp src/slaqps.cpp src/slatrd.cpp src/slatrd2.cpp src/slatrd_mgpu.cpp src/strevc3.cpp src/strevc3_mt.cpp
+blasf77,sger,src/sgetf2_nopiv.cpp
+blasf77,srot,src/sgeev.cpp src/sgeev_m.cpp
+blasf77,sscal,magmablas/ssymv_mgpu.cu src/cheevd.cpp src/cheevd_gpu.cpp src/cheevd_m.cpp src/cheevdx.cpp src/cheevdx_2stage.cpp src/cheevdx_2stage_m.cpp src/cheevdx_gpu.cpp src/cheevdx_m.cpp src/cheevr.cpp src/cheevr_gpu.cpp src/cheevx.cpp src/cheevx_gpu.cpp src/clatrsd.cpp src/sgeev.cpp src/sgeev_m.cpp src/sgetf2_nopiv.cpp src/slabrd_gpu.cpp src/slaqtrsd.cpp src/slatrd.cpp src/slatrd2.cpp src/slatrd_mgpu.cpp src/ssyevd.cpp src/ssyevd_gpu.cpp src/ssyevd_m.cpp src/ssyevdx.cpp src/ssyevdx_2stage.cpp src/ssyevdx_2stage_m.cpp src/ssyevdx_gpu.cpp src/ssyevdx_m.cpp src/ssytrf_nopiv_cpu.cpp src/strevc3.cpp src/strevc3_mt.cpp
+blasf77,sswap,src/sgeqp3.cpp src/sgeqp3_gpu.cpp src/slaqps.cpp src/ssidi.cpp src/sstedx.cpp src/sstedx_m.cpp
+blasf77,ssymm,magmablas/blas_sbatched.cpp
+blasf77,ssymv,src/core_slarfy.cpp
+blasf77,ssyr,src/ssytrf_nopiv_cpu.cpp
+blasf77,ssyr2,src/core_slarfy.cpp
+blasf77,ssyr2k,magmablas/blas_sbatched.cpp
+blasf77,ssyrk,magmablas/blas_sbatched.cpp
+blasf77,strmm,magmablas/blas_sbatched.cpp src/sgegqr_gpu.cpp
+blasf77,strmv,src/sgglse.cpp src/slahr2.cpp src/slahr2_m.cpp
+blasf77,strsm,magmablas/blas_sbatched.cpp src/sgels.cpp src/sgeqrs_gpu.cpp src/sgetrf_nopiv.cpp src/ssytrf_nopiv_cpu.cpp
+blasf77,strsv,src/sgeqrs_gpu.cpp src/sgglse.cpp
+blasf77,zaxpy,magmablas/zhemv_mgpu.cu src/core_zlarfy.cpp src/zgglse.cpp src/zlabrd_gpu.cpp src/zlahr2.cpp src/zlahr2_m.cpp src/zlatrd.cpp src/zlatrd2.cpp src/zlatrd_mgpu.cpp src/zlatrsd.cpp
+blasf77,zcopy,src/zgegqr_gpu.cpp src/zgglse.cpp src/zheevdx_2stage.cpp src/zheevdx_2stage_m.cpp src/zlahr2.cpp src/zlahr2_m.cpp src/ztrevc3.cpp src/ztrevc3_mt.cpp
+blasf77,zdscal,src/zgeev.cpp src/zgeev_m.cpp src/zhetrf_nopiv_cpu.cpp src/zlatrsd.cpp src/ztrevc3.cpp src/ztrevc3_mt.cpp
+blasf77,zgemm,magmablas/blas_zbatched.cpp src/zgesdd.cpp src/zgesvd.cpp src/zgetrf_nopiv.cpp src/zhetrf_nopiv_cpu.cpp src/zlaqps.cpp src/zsytrf_nopiv_cpu.cpp src/ztrevc3.cpp src/ztrevc3_mt.cpp
+blasf77,zgemv,src/zgglse.cpp src/zlabrd_gpu.cpp src/zlahr2.cpp src/zlahr2_m.cpp src/zlaqps.cpp src/zlatrd.cpp src/zlatrd2.cpp src/zlatrd_mgpu.cpp src/ztrevc3.cpp src/ztrevc3_mt.cpp
+blasf77,zgeru,src/zgetf2_nopiv.cpp
+blasf77,zhemm,magmablas/blas_zbatched.cpp
+blasf77,zhemv,src/core_zlarfy.cpp
+blasf77,zher,src/zhetrf_nopiv_cpu.cpp
+blasf77,zher2,src/core_zlarfy.cpp
+blasf77,zher2k,magmablas/blas_zbatched.cpp
+blasf77,zherk,magmablas/blas_zbatched.cpp
+blasf77,zscal,magmablas/zhemv_mgpu.cu src/zgeev.cpp src/zgeev_m.cpp src/zgetf2_nopiv.cpp src/zlabrd_gpu.cpp src/zlatrd.cpp src/zlatrd2.cpp src/zlatrd_mgpu.cpp src/zsytrf_nopiv_cpu.cpp
+blasf77,zswap,src/zgeqp3.cpp src/zgeqp3_gpu.cpp src/zheevr.cpp src/zheevx.cpp src/zlaqps.cpp
+blasf77,ztrmm,magmablas/blas_zbatched.cpp src/zgegqr_gpu.cpp
+blasf77,ztrmv,src/zgglse.cpp src/zlahr2.cpp src/zlahr2_m.cpp
+blasf77,ztrsm,magmablas/blas_zbatched.cpp src/zgels.cpp src/zgeqrs_gpu.cpp src/zgetrf_nopiv.cpp src/zhetrf_nopiv_cpu.cpp src/zsytrf_nopiv_cpu.cpp
+blasf77,ztrsv,src/zgeqrs_gpu.cpp src/zgglse.cpp
+lapackf77,cbdsqr,src/cgesvd.cpp
+lapackf77,cgebak,src/cgeev.cpp src/cgeev_m.cpp
+lapackf77,cgebal,src/cgeev.cpp src/cgeev_m.cpp
+lapackf77,cgebrd,src/cgebrd.cpp src/cgesdd.cpp src/cgesvd.cpp
+lapackf77,cgehd2,src/cgehrd.cpp src/cgehrd2.cpp src/cgehrd_m.cpp
+lapackf77,cgehrd,src/cgeev.cpp src/cgeev_m.cpp
+lapackf77,cgelqf,src/cgesdd.cpp src/cgesvd.cpp
+lapackf77,cgeqlf,src/cgeqlf.cpp
+lapackf77,cgeqrf,src/cgegqr_gpu.cpp src/cgeqp3.cpp src/cgeqrf.cpp src/cgeqrf2_gpu.cpp src/cgeqrf3_gpu.cpp src/cgeqrf_gpu.cpp src/cgeqrf_m.cpp src/cgeqrf_mgpu.cpp src/cgesdd.cpp src/cgesvd.cpp src/chetrd_he2hb.cpp src/chetrd_he2hb_mgpu.cpp
+lapackf77,cgerqf,src/cggrqf.cpp
+lapackf77,cgesvd,src/cgegqr_gpu.cpp
+lapackf77,cgetrf,src/cgetrf.cpp src/cgetrf2_mgpu.cpp src/cgetrf_gpu.cpp src/cgetrf_m.cpp src/cgetrf_mgpu.cpp src/chetrf_aasen.cpp
+lapackf77,cgetrs,src/cgesv.cpp
+lapackf77,cggrqf,src/cgglse.cpp
+lapackf77,cheev,sparse/src/clobpcg.cpp
+lapackf77,cheevd,src/cheevd.cpp src/cheevd_gpu.cpp src/cheevd_m.cpp
+lapackf77,cheevr,src/cheevr.cpp src/cheevr_gpu.cpp
+lapackf77,cheevx,src/cheevdx.cpp src/cheevdx_2stage.cpp src/cheevdx_2stage_m.cpp src/cheevdx_gpu.cpp src/cheevdx_m.cpp src/cheevx.cpp src/cheevx_gpu.cpp
+lapackf77,chegst,src/chegst.cpp src/chegst_gpu.cpp src/chegst_m.cpp
+lapackf77,chegvd,sparse/src/clobpcg.cpp src/chegvd.cpp src/chegvd_m.cpp src/chegvdx.cpp src/chegvdx_2stage.cpp src/chegvdx_2stage_m.cpp src/chegvdx_m.cpp
+lapackf77,chetf2,src/chetrf.cpp src/chetrf_gpu.cpp
+lapackf77,chetrd,src/chetrd.cpp src/chetrd2_gpu.cpp src/chetrd_gpu.cpp src/chetrd_mgpu.cpp
+lapackf77,chetrs,src/chesv.cpp
+lapackf77,chseqr,src/cgeev.cpp src/cgeev_m.cpp
+lapackf77,clacgv,src/cgelqf.cpp src/cgelqf_gpu.cpp src/chetrf_nopiv_cpu.cpp src/clabrd_gpu.cpp src/clahr2.cpp src/clahr2_m.cpp src/clatrd.cpp src/clatrd2.cpp src/clatrd_mgpu.cpp
+lapackf77,clacp2,src/cgesdd.cpp
+lapackf77,clacpy,magmablas/blas_cbatched.cpp src/cgeev.cpp src/cgeev_m.cpp src/cgesdd.cpp src/cgesvd.cpp src/cheevd.cpp src/cheevd_m.cpp src/cheevdx.cpp src/cheevdx_2stage.cpp src/cheevdx_2stage_m.cpp src/cheevdx_gpu.cpp src/cheevdx_m.cpp src/cheevx.cpp src/cheevx_gpu.cpp src/ctrevc3.cpp src/ctrevc3_mt.cpp src/cungqr.cpp src/cungqr2.cpp src/cungqr_m.cpp
+lapackf77,clacrm,src/cgesdd.cpp
+lapackf77,clange,src/cgeev.cpp src/cgeev_m.cpp src/cgerfs_nopiv_gpu.cpp src/cgesdd.cpp src/cgesvd.cpp
+lapackf77,clanhe,src/cheevd.cpp src/cheevd_m.cpp src/cheevdx.cpp src/cheevdx_2stage.cpp src/cheevdx_2stage_m.cpp src/cheevdx_m.cpp src/cheevr.cpp src/cheevx.cpp
+lapackf77,claqp2,src/cgeqp3.cpp
+lapackf77,clarcm,src/cgesdd.cpp
+lapackf77,clarfb,src/cbulge_back.cpp src/cbulge_back_m.cpp src/cungqr.cpp src/cungqr2.cpp src/cungqr_m.cpp
+lapackf77,clarfg,src/clabrd_gpu.cpp src/clahr2.cpp src/clahr2_m.cpp src/claqps.cpp src/clatrd.cpp src/clatrd2.cpp src/clatrd_mgpu.cpp src/core_chbtype1cb.cpp src/core_chbtype2cb.cpp
+lapackf77,clarft,src/cgeqlf.cpp src/cgeqrf.cpp src/cgeqrf2_gpu.cpp src/cgeqrf3_gpu.cpp src/cgeqrf_gpu.cpp src/cgeqrf_mgpu.cpp src/cgeqrf_ooc.cpp src/chetrd_hb2st.cpp src/chetrd_he2hb.cpp src/chetrd_he2hb_mgpu.cpp src/cunglq.cpp src/cungqr.cpp src/cungqr2.cpp src/cungqr_m.cpp src/cunmlq.cpp src/cunmql.cpp src/cunmql2_gpu.cpp src/cunmqr.cpp src/cunmqr2_gpu.cpp src/cunmqr_m.cpp src/cunmrq.cpp
+lapackf77,clarfx,src/core_chbtype2cb.cpp
+lapackf77,clarnv,sparse/control/magma_csolverinfo.cpp sparse/src/cidr.cpp sparse/src/cidr_merge.cpp sparse/src/cidr_strms.cpp sparse/src/cpidr.cpp sparse/src/cpidr_merge.cpp sparse/src/cpidr_strms.cpp
+lapackf77,clascl,src/cgeev.cpp src/cgeev_m.cpp src/cgesdd.cpp src/cgesvd.cpp src/cheevd.cpp src/cheevd_m.cpp src/cheevdx.cpp src/cheevdx_2stage.cpp src/cheevdx_2stage_m.cpp src/cheevdx_m.cpp src/cheevr.cpp src/cheevx.cpp
+lapackf77,claset,src/cgehrd_m.cpp src/cgesdd.cpp src/cgesvd.cpp src/clahr2_m.cpp src/ctrevc3.cpp src/ctrevc3_mt.cpp src/cunglq.cpp src/cungqr.cpp src/cungqr2.cpp src/cungqr_m.cpp
+lapackf77,claswp,src/cgetrf_m.cpp src/cgetrs_gpu.cpp
+lapackf77,clatrs,src/ctrevc3.cpp
+lapackf77,clauum,src/clauum.cpp src/clauum_gpu.cpp
+lapackf77,cpotrf,src/cgegqr_gpu.cpp src/cpotrf.cpp src/cpotrf3_mgpu.cpp src/cpotrf_gpu.cpp src/cpotrf_m.cpp src/cpotrf_mgpu.cpp
+lapackf77,cpotrs,src/cposv.cpp
+lapackf77,cstein,src/cheevr.cpp src/cheevr_gpu.cpp src/cheevx.cpp src/cheevx_gpu.cpp
+lapackf77,cstemr,src/cheevr.cpp src/cheevr_gpu.cpp
+lapackf77,csteqr,src/cheevx.cpp src/cheevx_gpu.cpp src/cstedx.cpp src/cstedx_m.cpp
+lapackf77,csyr,src/csytrf_nopiv_cpu.cpp
+lapackf77,ctrevc,src/cgeev.cpp src/cgeev_m.cpp
+lapackf77,ctrevc3,src/cgeev.cpp src/cgeev_m.cpp
+lapackf77,ctrtri,src/cgeqrf_gpu.cpp src/ctrtri.cpp src/ctrtri_gpu.cpp
+lapackf77,cungbr,src/cgesdd.cpp src/cgesvd.cpp
+lapackf77,cunghr,src/cgeev.cpp src/cgeev_m.cpp
+lapackf77,cunglq,src/cgesdd.cpp src/cgesvd.cpp
+lapackf77,cungql,src/cungtr.cpp
+lapackf77,cungqr,src/cgesdd.cpp src/cgesvd.cpp src/cungbr.cpp src/cungqr_gpu.cpp
+lapackf77,cungtr,src/cheevx.cpp src/cheevx_gpu.cpp
+lapackf77,cunmbr,src/cgesdd.cpp src/cgesvd.cpp
+lapackf77,cunmlq,src/cunmbr.cpp src/cunmlq.cpp
+lapackf77,cunmql,src/cunmql.cpp
+lapackf77,cunmqr,src/cgels.cpp src/cgeqp3.cpp src/cgglse.cpp src/cunmbr.cpp src/cunmqr.cpp src/cunmqr_gpu.cpp src/cunmqr_m.cpp
+lapackf77,cunmrq,src/cgglse.cpp src/cggrqf.cpp src/cunmrq.cpp
+lapackf77,dbdsdc,src/dgesdd.cpp src/zgesdd.cpp
+lapackf77,dbdsqr,src/dgesvd.cpp
+lapackf77,dgebak,src/dgeev.cpp src/dgeev_m.cpp
+lapackf77,dgebal,src/dgeev.cpp src/dgeev_m.cpp
+lapackf77,dgebrd,src/dgebrd.cpp src/dgesdd.cpp src/dgesvd.cpp
+lapackf77,dgehd2,src/dgehrd.cpp src/dgehrd2.cpp src/dgehrd_m.cpp
+lapackf77,dgehrd,src/dgeev.cpp src/dgeev_m.cpp
+lapackf77,dgelqf,src/dgesdd.cpp src/dgesvd.cpp
+lapackf77,dgeqlf,src/dgeqlf.cpp
+lapackf77,dgeqrf,src/dgegqr_gpu.cpp src/dgeqp3.cpp src/dgeqrf.cpp src/dgeqrf2_gpu.cpp src/dgeqrf3_gpu.cpp src/dgeqrf_gpu.cpp src/dgeqrf_m.cpp src/dgeqrf_mgpu.cpp src/dgesdd.cpp src/dgesvd.cpp src/dsytrd_sy2sb.cpp src/dsytrd_sy2sb_mgpu.cpp
+lapackf77,dgerqf,src/dggrqf.cpp
+lapackf77,dgesvd,src/dgegqr_gpu.cpp
+lapackf77,dgetrf,src/dgetrf.cpp src/dgetrf2_mgpu.cpp src/dgetrf_gpu.cpp src/dgetrf_m.cpp src/dgetrf_mgpu.cpp src/dsytrf_aasen.cpp
+lapackf77,dgetrs,src/dgesv.cpp
+lapackf77,dggrqf,src/dgglse.cpp
+lapackf77,dhseqr,src/dgeev.cpp src/dgeev_m.cpp
+lapackf77,dlabad,src/dgeev.cpp src/dgeev_m.cpp src/dlaqtrsd.cpp src/zgeev.cpp src/zgeev_m.cpp src/zlatrsd.cpp src/ztrevc3.cpp src/ztrevc3_mt.cpp
+lapackf77,dlacpy,magmablas/blas_dbatched.cpp src/dgeev.cpp src/dgeev_m.cpp src/dgesdd.cpp src/dgesvd.cpp src/dlaex0.cpp src/dlaex0_m.cpp src/dlaex3.cpp src/dlaex3_m.cpp src/dorgqr.cpp src/dorgqr2.cpp src/dorgqr_m.cpp src/dsyevd.cpp src/dsyevd_m.cpp src/dsyevdx.cpp src/dsyevdx_2stage.cpp src/dsyevdx_2stage_m.cpp src/dsyevdx_m.cpp src/dtrevc3.cpp src/dtrevc3_mt.cpp
+lapackf77,dladiv,src/dlaln2.cpp
+lapackf77,dlaed2,src/dlaex1.cpp src/dlaex1_m.cpp
+lapackf77,dlaed4,src/dlaex3.cpp src/dlaex3_m.cpp
+lapackf77,dlaln2,src/dlaqtrsd.cpp
+lapackf77,dlamc3,src/dlaex3.cpp src/dlaex3_m.cpp
+lapackf77,dlamch,control/magma_dauxiliary.cpp control/magma_zauxiliary.cpp magmablas/dgesvj_batched_small_sm.cu magmablas/dlaqps2_gpu.cu magmablas/dlascl.cu magmablas/dsyevj_batched_small_sm.cu magmablas/sort.cuh magmablas/zgesvj_batched_small_sm.cu magmablas/zheevj_batched_small_sm.cu magmablas/zlaqps2_gpu.cu magmablas/zlascl.cu sparse/blas/magma_dcuspaxpy.cpp sparse/blas/magma_dcuspmm.cpp sparse/blas/magma_zcuspaxpy.cpp sparse/blas/magma_zcuspmm.cpp sparse/control/magma_dmlumerge.cpp sparse/control/magma_dmscale.cpp sparse/control/magma_dsolverinfo.cpp sparse/control/magma_zmlumerge.cpp sparse/control/magma_zmscale.cpp sparse/control/magma_zsolverinfo.cpp sparse/src/dbicg.cpp sparse/src/dbicgstab.cpp sparse/src/dbicgstab_merge.cpp sparse/src/dbombard.cpp sparse/src/dbombard_merge.cpp sparse/src/dbpcg.cpp sparse/src/dcg.cpp sparse/src/dcg_merge.cpp sparse/src/dcg_res.cpp sparse/src/dcgs.cpp sparse/src/dcgs_merge.cpp sparse/src/dfgmres.cpp sparse/src/didr.cpp sparse/src/didr_merge.cpp sparse/src/didr_strms.cpp sparse/src/djacobi.cpp sparse/src/dlobpcg.cpp sparse/src/dlsqr.cpp sparse/src/dpbicg.cpp sparse/src/dpbicgstab.cpp sparse/src/dpbicgstab_merge.cpp sparse/src/dpcg.cpp sparse/src/dpcg_merge.cpp sparse/src/dpcgs.cpp sparse/src/dpcgs_merge.cpp sparse/src/dpidr.cpp sparse/src/dpidr_merge.cpp sparse/src/dpidr_strms.cpp sparse/src/dpqmr.cpp sparse/src/dpqmr_merge.cpp sparse/src/dptfqmr.cpp sparse/src/dptfqmr_merge.cpp sparse/src/dqmr.cpp sparse/src/dqmr_merge.cpp sparse/src/dtfqmr.cpp sparse/src/dtfqmr_merge.cpp sparse/src/zbicg.cpp sparse/src/zbicgstab.cpp sparse/src/zbicgstab_merge.cpp sparse/src/zbombard.cpp sparse/src/zbombard_merge.cpp sparse/src/zbpcg.cpp sparse/src/zcg.cpp sparse/src/zcg_merge.cpp sparse/src/zcg_res.cpp sparse/src/zcgs.cpp sparse/src/zcgs_merge.cpp sparse/src/zfgmres.cpp sparse/src/zidr.cpp sparse/src/zidr_merge.cpp sparse/src/zidr_strms.cpp sparse/src/zjacobi.cpp sparse/src/zlobpcg.cpp sparse/src/zlsqr.cpp sparse/src/zpbicg.cpp sparse/src/zpbicgstab.cpp sparse/src/zpbicgstab_merge.cpp sparse/src/zpcg.cpp sparse/src/zpcg_merge.cpp sparse/src/zpcgs.cpp sparse/src/zpcgs_merge.cpp sparse/src/zpidr.cpp sparse/src/zpidr_merge.cpp sparse/src/zpidr_strms.cpp sparse/src/zpqmr.cpp sparse/src/zpqmr_merge.cpp sparse/src/zptfqmr.cpp sparse/src/zptfqmr_merge.cpp sparse/src/zqmr.cpp sparse/src/zqmr_merge.cpp sparse/src/ztfqmr.cpp sparse/src/ztfqmr_merge.cpp src/dfgmres_spd_gpu.cpp src/dgeev.cpp src/dgeev_m.cpp src/dgegqr_gpu.cpp src/dgerfs_nopiv_gpu.cpp src/dgesdd.cpp src/dgesvd.cpp src/dgesvj_batched.cpp src/dgetf2_nopiv.cpp src/dlaln2.cpp src/dlaqps.cpp src/dlaqtrsd.cpp src/dsgeqrsv_gpu.cpp src/dsgesv_gpu.cpp src/dshposv_gmres_gpu.cpp src/dsposv_gpu.cpp src/dssysv_gpu.cpp src/dstedx.cpp src/dstedx_m.cpp src/dsyevd.cpp src/dsyevd_gpu.cpp src/dsyevd_m.cpp src/dsyevdx.cpp src/dsyevdx_2stage.cpp src/dsyevdx_2stage_m.cpp src/dsyevdx_gpu.cpp src/dsyevdx_m.cpp src/dsytrf_nopiv_cpu.cpp src/dxgesv_gmres_gpu.cpp src/zcgeqrsv_gpu.cpp src/zcgesv_gpu.cpp src/zchesv_gpu.cpp src/zcposv_gpu.cpp src/zgeev.cpp src/zgeev_m.cpp src/zgegqr_gpu.cpp src/zgerfs_nopiv_gpu.cpp src/zgesdd.cpp src/zgesvd.cpp src/zgesvj_batched.cpp src/zgetf2_nopiv.cpp src/zheevd.cpp src/zheevd_gpu.cpp src/zheevd_m.cpp src/zheevdx.cpp src/zheevdx_2stage.cpp src/zheevdx_2stage_m.cpp src/zheevdx_gpu.cpp src/zheevdx_m.cpp src/zheevr.cpp src/zheevr_gpu.cpp src/zheevx.cpp src/zheevx_gpu.cpp src/zhetrf_nopiv_cpu.cpp src/zlaqps.cpp src/zlatrsd.cpp src/zsytrf_nopiv_cpu.cpp src/ztrevc3.cpp src/ztrevc3_mt.cpp
+lapackf77,dlamrg,src/dlaex3.cpp src/dlaex3_m.cpp
+lapackf77,dlange,src/dgeev.cpp src/dgeev_m.cpp src/dgerfs_nopiv_gpu.cpp src/dgesdd.cpp src/dgesvd.cpp src/dsgeqrsv_gpu.cpp src/dsgesv_gpu.cpp src/dshposv_gmres_gpu.cpp src/dsposv_gpu.cpp src/dssysv_gpu.cpp src/dxgesv_gmres_gpu.cpp
+lapackf77,dlanst,src/dstedx.cpp src/dstedx_m.cpp
+lapackf77,dlansy,src/dsyevd.cpp src/dsyevd_m.cpp src/dsyevdx.cpp src/dsyevdx_2stage.cpp src/dsyevdx_2stage_m.cpp src/dsyevdx_m.cpp
+lapackf77,dlapy2,src/dgeev.cpp src/dgeev_m.cpp
+lapackf77,dlaqp2,src/dgeqp3.cpp
+lapackf77,dlarfb,src/dbulge_back.cpp src/dbulge_back_m.cpp src/dorgqr.cpp src/dorgqr2.cpp src/dorgqr_m.cpp
+lapackf77,dlarfg,src/core_dsbtype1cb.cpp src/core_dsbtype2cb.cpp src/dlabrd_gpu.cpp src/dlahr2.cpp src/dlahr2_m.cpp src/dlaqps.cpp src/dlatrd.cpp src/dlatrd2.cpp src/dlatrd_mgpu.cpp
+lapackf77,dlarft,src/dgeqlf.cpp src/dgeqrf.cpp src/dgeqrf2_gpu.cpp src/dgeqrf3_gpu.cpp src/dgeqrf_gpu.cpp src/dgeqrf_mgpu.cpp src/dgeqrf_ooc.cpp src/dorglq.cpp src/dorgqr.cpp src/dorgqr2.cpp src/dorgqr_m.cpp src/dormlq.cpp src/dormql.cpp src/dormql2_gpu.cpp src/dormqr.cpp src/dormqr2_gpu.cpp src/dormqr_m.cpp src/dormrq.cpp src/dsytrd_sb2st.cpp src/dsytrd_sy2sb.cpp src/dsytrd_sy2sb_mgpu.cpp
+lapackf77,dlarfx,src/core_dsbtype2cb.cpp
+lapackf77,dlarnv,sparse/control/magma_dsolverinfo.cpp sparse/src/didr.cpp sparse/src/didr_merge.cpp sparse/src/didr_strms.cpp sparse/src/dpidr.cpp sparse/src/dpidr_merge.cpp sparse/src/dpidr_strms.cpp
+lapackf77,dlartg,src/dfgmres_spd_gpu.cpp src/dgeev.cpp src/dgeev_m.cpp
+lapackf77,dlascl,src/dgeev.cpp src/dgeev_m.cpp src/dgesdd.cpp src/dgesvd.cpp src/dstedx.cpp src/dstedx_m.cpp src/dsyevd.cpp src/dsyevd_m.cpp src/dsyevdx.cpp src/dsyevdx_2stage.cpp src/dsyevdx_2stage_m.cpp src/dsyevdx_m.cpp src/zgesdd.cpp src/zgesvd.cpp
+lapackf77,dlaset,src/dgehrd_m.cpp src/dgesdd.cpp src/dgesvd.cpp src/dlaex3.cpp src/dlaex3_m.cpp src/dlahr2_m.cpp src/dorglq.cpp src/dorgqr.cpp src/dorgqr2.cpp src/dorgqr_m.cpp src/dstedx.cpp src/dstedx_m.cpp src/dtrevc3.cpp src/dtrevc3_mt.cpp
+lapackf77,dlaswp,src/dgetrf_m.cpp src/dgetrs_gpu.cpp
+lapackf77,dlauum,src/dlauum.cpp src/dlauum_gpu.cpp
+lapackf77,dorgbr,src/dgesdd.cpp src/dgesvd.cpp
+lapackf77,dorghr,src/dgeev.cpp src/dgeev_m.cpp
+lapackf77,dorglq,src/dgesdd.cpp src/dgesvd.cpp
+lapackf77,dorgql,src/dorgtr.cpp
+lapackf77,dorgqr,src/dgesdd.cpp src/dgesvd.cpp src/dorgbr.cpp src/dorgqr_gpu.cpp
+lapackf77,dormbr,src/dgesdd.cpp src/dgesvd.cpp
+lapackf77,dormlq,src/dormbr.cpp src/dormlq.cpp
+lapackf77,dormql,src/dormql.cpp
+lapackf77,dormqr,src/dgels.cpp src/dgeqp3.cpp src/dgglse.cpp src/dormbr.cpp src/dormqr.cpp src/dormqr_gpu.cpp src/dormqr_m.cpp
+lapackf77,dormrq,src/dgglse.cpp src/dggrqf.cpp src/dormrq.cpp
+lapackf77,dpotrf,src/dgegqr_gpu.cpp src/dpotrf.cpp src/dpotrf3_mgpu.cpp src/dpotrf_gpu.cpp src/dpotrf_m.cpp src/dpotrf_mgpu.cpp
+lapackf77,dpotrs,src/dposv.cpp
+lapackf77,dstebz,src/zheevr.cpp src/zheevr_gpu.cpp src/zheevx.cpp src/zheevx_gpu.cpp
+lapackf77,dsteqr,src/dlaex0.cpp src/dlaex0_m.cpp src/dstedx.cpp src/dstedx_m.cpp
+lapackf77,dsterf,src/dsyevd.cpp src/dsyevd_gpu.cpp src/dsyevd_m.cpp src/dsyevdx.cpp src/dsyevdx_2stage.cpp src/dsyevdx_2stage_m.cpp src/dsyevdx_gpu.cpp src/dsyevdx_m.cpp src/zheevd.cpp src/zheevd_gpu.cpp src/zheevd_m.cpp src/zheevdx.cpp src/zheevdx_2stage.cpp src/zheevdx_2stage_m.cpp src/zheevdx_gpu.cpp src/zheevdx_m.cpp src/zheevr.cpp src/zheevr_gpu.cpp src/zheevx.cpp src/zheevx_gpu.cpp
+lapackf77,dsyev,sparse/src/dlobpcg.cpp
+lapackf77,dsyevd,src/dsyevd.cpp src/dsyevd_gpu.cpp src/dsyevd_m.cpp src/dsyevdx_gpu.cpp
+lapackf77,dsyevx,src/dsyevdx.cpp src/dsyevdx_2stage.cpp src/dsyevdx_2stage_m.cpp src/dsyevdx_m.cpp
+lapackf77,dsygst,src/dsygst.cpp src/dsygst_gpu.cpp src/dsygst_m.cpp
+lapackf77,dsygvd,sparse/src/dlobpcg.cpp src/dsygvd.cpp src/dsygvd_m.cpp src/dsygvdx.cpp src/dsygvdx_2stage.cpp src/dsygvdx_2stage_m.cpp src/dsygvdx_m.cpp
+lapackf77,dsytf2,src/dsytrf.cpp src/dsytrf_gpu.cpp
+lapackf77,dsytrd,src/dsytrd.cpp src/dsytrd2_gpu.cpp src/dsytrd_gpu.cpp src/dsytrd_mgpu.cpp
+lapackf77,dsytrs,src/dsysv.cpp
+lapackf77,dtrevc,src/dgeev.cpp src/dgeev_m.cpp
+lapackf77,dtrevc3,src/dgeev.cpp src/dgeev_m.cpp
+lapackf77,dtrtri,src/dgeqrf_gpu.cpp src/dtrtri.cpp src/dtrtri_gpu.cpp
+lapackf77,ieeeck,src/cheevr.cpp src/cheevr_gpu.cpp src/zheevr.cpp src/zheevr_gpu.cpp
+lapackf77,sbdsdc,src/cgesdd.cpp src/sgesdd.cpp
+lapackf77,sbdsqr,src/sgesvd.cpp
+lapackf77,sgebak,src/sgeev.cpp src/sgeev_m.cpp
+lapackf77,sgebal,src/sgeev.cpp src/sgeev_m.cpp
+lapackf77,sgebrd,src/sgebrd.cpp src/sgesdd.cpp src/sgesvd.cpp
+lapackf77,sgehd2,src/sgehrd.cpp src/sgehrd2.cpp src/sgehrd_m.cpp
+lapackf77,sgehrd,src/sgeev.cpp src/sgeev_m.cpp
+lapackf77,sgelqf,src/sgesdd.cpp src/sgesvd.cpp
+lapackf77,sgeqlf,src/sgeqlf.cpp
+lapackf77,sgeqrf,src/sgegqr_gpu.cpp src/sgeqp3.cpp src/sgeqrf.cpp src/sgeqrf2_gpu.cpp src/sgeqrf3_gpu.cpp src/sgeqrf_gpu.cpp src/sgeqrf_m.cpp src/sgeqrf_mgpu.cpp src/sgesdd.cpp src/sgesvd.cpp src/ssytrd_sy2sb.cpp src/ssytrd_sy2sb_mgpu.cpp
+lapackf77,sgerqf,src/sggrqf.cpp
+lapackf77,sgesvd,src/sgegqr_gpu.cpp
+lapackf77,sgetrf,src/sgetrf.cpp src/sgetrf2_mgpu.cpp src/sgetrf_gpu.cpp src/sgetrf_m.cpp src/sgetrf_mgpu.cpp src/ssytrf_aasen.cpp src/xhsgetrf_gpu.cpp src/xshgetrf_gpu.cpp
+lapackf77,sgetrs,src/sgesv.cpp
+lapackf77,sggrqf,src/sgglse.cpp
+lapackf77,shseqr,src/sgeev.cpp src/sgeev_m.cpp
+lapackf77,slabad,src/cgeev.cpp src/cgeev_m.cpp src/clatrsd.cpp src/ctrevc3.cpp src/ctrevc3_mt.cpp src/sgeev.cpp src/sgeev_m.cpp src/slaqtrsd.cpp
+lapackf77,slacpy,magmablas/blas_sbatched.cpp src/sgeev.cpp src/sgeev_m.cpp src/sgesdd.cpp src/sgesvd.cpp src/slaex0.cpp src/slaex0_m.cpp src/slaex3.cpp src/slaex3_m.cpp src/sorgqr.cpp src/sorgqr2.cpp src/sorgqr_m.cpp src/ssyevd.cpp src/ssyevd_m.cpp src/ssyevdx.cpp src/ssyevdx_2stage.cpp src/ssyevdx_2stage_m.cpp src/ssyevdx_m.cpp src/strevc3.cpp src/strevc3_mt.cpp
+lapackf77,sladiv,src/slaln2.cpp
+lapackf77,slaed2,src/slaex1.cpp src/slaex1_m.cpp
+lapackf77,slaed4,src/slaex3.cpp src/slaex3_m.cpp
+lapackf77,slaln2,src/slaqtrsd.cpp
+lapackf77,slamc3,src/slaex3.cpp src/slaex3_m.cpp
+lapackf77,slamch,control/magma_cauxiliary.cpp control/magma_sauxiliary.cpp magmablas/cgesvj_batched_small_sm.cu magmablas/cheevj_batched_small_sm.cu magmablas/claqps2_gpu.cu magmablas/clascl.cu magmablas/dlag2s.cu magmablas/dlat2s.cu magmablas/sgesvj_batched_small_sm.cu magmablas/slaqps2_gpu.cu magmablas/slascl.cu magmablas/sort.cuh magmablas/ssyevj_batched_small_sm.cu magmablas/zlag2c.cu magmablas/zlat2c.cu sparse/blas/magma_ccuspaxpy.cpp sparse/blas/magma_ccuspmm.cpp sparse/blas/magma_scuspaxpy.cpp sparse/blas/magma_scuspmm.cpp sparse/control/magma_cmlumerge.cpp sparse/control/magma_cmscale.cpp sparse/control/magma_csolverinfo.cpp sparse/control/magma_smlumerge.cpp sparse/control/magma_smscale.cpp sparse/control/magma_ssolverinfo.cpp sparse/src/cbicg.cpp sparse/src/cbicgstab.cpp sparse/src/cbicgstab_merge.cpp sparse/src/cbombard.cpp sparse/src/cbombard_merge.cpp sparse/src/cbpcg.cpp sparse/src/ccg.cpp sparse/src/ccg_merge.cpp sparse/src/ccg_res.cpp sparse/src/ccgs.cpp sparse/src/ccgs_merge.cpp sparse/src/cfgmres.cpp sparse/src/cidr.cpp sparse/src/cidr_merge.cpp sparse/src/cidr_strms.cpp sparse/src/cjacobi.cpp sparse/src/clobpcg.cpp sparse/src/clsqr.cpp sparse/src/cpbicg.cpp sparse/src/cpbicgstab.cpp sparse/src/cpbicgstab_merge.cpp sparse/src/cpcg.cpp sparse/src/cpcg_merge.cpp sparse/src/cpcgs.cpp sparse/src/cpcgs_merge.cpp sparse/src/cpidr.cpp sparse/src/cpidr_merge.cpp sparse/src/cpidr_strms.cpp sparse/src/cpqmr.cpp sparse/src/cpqmr_merge.cpp sparse/src/cptfqmr.cpp sparse/src/cptfqmr_merge.cpp sparse/src/cqmr.cpp sparse/src/cqmr_merge.cpp sparse/src/ctfqmr.cpp sparse/src/ctfqmr_merge.cpp sparse/src/sbicg.cpp sparse/src/sbicgstab.cpp sparse/src/sbicgstab_merge.cpp sparse/src/sbombard.cpp sparse/src/sbombard_merge.cpp sparse/src/sbpcg.cpp sparse/src/scg.cpp sparse/src/scg_merge.cpp sparse/src/scg_res.cpp sparse/src/scgs.cpp sparse/src/scgs_merge.cpp sparse/src/sfgmres.cpp sparse/src/sidr.cpp sparse/src/sidr_merge.cpp sparse/src/sidr_strms.cpp sparse/src/sjacobi.cpp sparse/src/slobpcg.cpp sparse/src/slsqr.cpp sparse/src/spbicg.cpp sparse/src/spbicgstab.cpp sparse/src/spbicgstab_merge.cpp sparse/src/spcg.cpp sparse/src/spcg_merge.cpp sparse/src/spcgs.cpp sparse/src/spcgs_merge.cpp sparse/src/spidr.cpp sparse/src/spidr_merge.cpp sparse/src/spidr_strms.cpp sparse/src/spqmr.cpp sparse/src/spqmr_merge.cpp sparse/src/sptfqmr.cpp sparse/src/sptfqmr_merge.cpp sparse/src/sqmr.cpp sparse/src/sqmr_merge.cpp sparse/src/stfqmr.cpp sparse/src/stfqmr_merge.cpp src/cgeev.cpp src/cgeev_m.cpp src/cgegqr_gpu.cpp src/cgerfs_nopiv_gpu.cpp src/cgesdd.cpp src/cgesvd.cpp src/cgesvj_batched.cpp src/cgetf2_nopiv.cpp src/cheevd.cpp src/cheevd_gpu.cpp src/cheevd_m.cpp src/cheevdx.cpp src/cheevdx_2stage.cpp src/cheevdx_2stage_m.cpp src/cheevdx_gpu.cpp src/cheevdx_m.cpp src/cheevr.cpp src/cheevr_gpu.cpp src/cheevx.cpp src/cheevx_gpu.cpp src/chetrf_nopiv_cpu.cpp src/claqps.cpp src/clatrsd.cpp src/csytrf_nopiv_cpu.cpp src/ctrevc3.cpp src/ctrevc3_mt.cpp src/sgeev.cpp src/sgeev_m.cpp src/sgegqr_gpu.cpp src/sgerfs_nopiv_gpu.cpp src/sgesdd.cpp src/sgesvd.cpp src/sgesvj_batched.cpp src/sgetf2_nopiv.cpp src/slaln2.cpp src/slaqps.cpp src/slaqtrsd.cpp src/sstedx.cpp src/sstedx_m.cpp src/ssyevd.cpp src/ssyevd_gpu.cpp src/ssyevd_m.cpp src/ssyevdx.cpp src/ssyevdx_2stage.cpp src/ssyevdx_2stage_m.cpp src/ssyevdx_gpu.cpp src/ssyevdx_m.cpp src/ssytrf_nopiv_cpu.cpp
+lapackf77,slamrg,src/slaex3.cpp src/slaex3_m.cpp
+lapackf77,slange,src/sgeev.cpp src/sgeev_m.cpp src/sgerfs_nopiv_gpu.cpp src/sgesdd.cpp src/sgesvd.cpp
+lapackf77,slanst,src/sstedx.cpp src/sstedx_m.cpp
+lapackf77,slansy,src/ssyevd.cpp src/ssyevd_m.cpp src/ssyevdx.cpp src/ssyevdx_2stage.cpp src/ssyevdx_2stage_m.cpp src/ssyevdx_m.cpp
+lapackf77,slapy2,src/sgeev.cpp src/sgeev_m.cpp
+lapackf77,slaqp2,src/sgeqp3.cpp
+lapackf77,slarfb,src/sbulge_back.cpp src/sbulge_back_m.cpp src/sorgqr.cpp src/sorgqr2.cpp src/sorgqr_m.cpp
+lapackf77,slarfg,src/core_ssbtype1cb.cpp src/core_ssbtype2cb.cpp src/slabrd_gpu.cpp src/slahr2.cpp src/slahr2_m.cpp src/slaqps.cpp src/slatrd.cpp src/slatrd2.cpp src/slatrd_mgpu.cpp
+lapackf77,slarft,src/sgeqlf.cpp src/sgeqrf.cpp src/sgeqrf2_gpu.cpp src/sgeqrf3_gpu.cpp src/sgeqrf_gpu.cpp src/sgeqrf_mgpu.cpp src/sgeqrf_ooc.cpp src/sorglq.cpp src/sorgqr.cpp src/sorgqr2.cpp src/sorgqr_m.cpp src/sormlq.cpp src/sormql.cpp src/sormql2_gpu.cpp src/sormqr.cpp src/sormqr2_gpu.cpp src/sormqr_m.cpp src/sormrq.cpp src/ssytrd_sb2st.cpp src/ssytrd_sy2sb.cpp src/ssytrd_sy2sb_mgpu.cpp
+lapackf77,slarfx,src/core_ssbtype2cb.cpp
+lapackf77,slarnv,sparse/control/magma_ssolverinfo.cpp sparse/src/sidr.cpp sparse/src/sidr_merge.cpp sparse/src/sidr_strms.cpp sparse/src/spidr.cpp sparse/src/spidr_merge.cpp sparse/src/spidr_strms.cpp
+lapackf77,slartg,src/sgeev.cpp src/sgeev_m.cpp
+lapackf77,slascl,src/cgesdd.cpp src/cgesvd.cpp src/sgeev.cpp src/sgeev_m.cpp src/sgesdd.cpp src/sgesvd.cpp src/sstedx.cpp src/sstedx_m.cpp src/ssyevd.cpp src/ssyevd_m.cpp src/ssyevdx.cpp src/ssyevdx_2stage.cpp src/ssyevdx_2stage_m.cpp src/ssyevdx_m.cpp
+lapackf77,slaset,src/sgehrd_m.cpp src/sgesdd.cpp src/sgesvd.cpp src/slaex3.cpp src/slaex3_m.cpp src/slahr2_m.cpp src/sorglq.cpp src/sorgqr.cpp src/sorgqr2.cpp src/sorgqr_m.cpp src/sstedx.cpp src/sstedx_m.cpp src/strevc3.cpp src/strevc3_mt.cpp
+lapackf77,slaswp,src/sgetrf_m.cpp src/sgetrs_gpu.cpp
+lapackf77,slauum,src/slauum.cpp src/slauum_gpu.cpp
+lapackf77,sorgbr,src/sgesdd.cpp src/sgesvd.cpp
+lapackf77,sorghr,src/sgeev.cpp src/sgeev_m.cpp
+lapackf77,sorglq,src/sgesdd.cpp src/sgesvd.cpp
+lapackf77,sorgql,src/sorgtr.cpp
+lapackf77,sorgqr,src/sgesdd.cpp src/sgesvd.cpp src/sorgbr.cpp src/sorgqr_gpu.cpp
+lapackf77,sormbr,src/sgesdd.cpp src/sgesvd.cpp
+lapackf77,sormlq,src/sormbr.cpp src/sormlq.cpp
+lapackf77,sormql,src/sormql.cpp
+lapackf77,sormqr,src/sgels.cpp src/sgeqp3.cpp src/sgglse.cpp src/sormbr.cpp src/sormqr.cpp src/sormqr_gpu.cpp src/sormqr_m.cpp
+lapackf77,sormrq,src/sgglse.cpp src/sggrqf.cpp src/sormrq.cpp
+lapackf77,spotrf,src/sgegqr_gpu.cpp src/shpotrf_gpu.cpp src/spotrf.cpp src/spotrf3_mgpu.cpp src/spotrf_gpu.cpp src/spotrf_m.cpp src/spotrf_mgpu.cpp
+lapackf77,spotrs,src/sposv.cpp
+lapackf77,sstebz,src/cheevr.cpp src/cheevr_gpu.cpp src/cheevx.cpp src/cheevx_gpu.cpp
+lapackf77,ssteqr,src/slaex0.cpp src/slaex0_m.cpp src/sstedx.cpp src/sstedx_m.cpp
+lapackf77,ssterf,src/cheevd.cpp src/cheevd_gpu.cpp src/cheevd_m.cpp src/cheevdx.cpp src/cheevdx_2stage.cpp src/cheevdx_2stage_m.cpp src/cheevdx_gpu.cpp src/cheevdx_m.cpp src/cheevr.cpp src/cheevr_gpu.cpp src/cheevx.cpp src/cheevx_gpu.cpp src/ssyevd.cpp src/ssyevd_gpu.cpp src/ssyevd_m.cpp src/ssyevdx.cpp src/ssyevdx_2stage.cpp src/ssyevdx_2stage_m.cpp src/ssyevdx_gpu.cpp src/ssyevdx_m.cpp
+lapackf77,ssyev,sparse/src/slobpcg.cpp
+lapackf77,ssyevd,src/ssyevd.cpp src/ssyevd_gpu.cpp src/ssyevd_m.cpp src/ssyevdx_gpu.cpp
+lapackf77,ssyevx,src/ssyevdx.cpp src/ssyevdx_2stage.cpp src/ssyevdx_2stage_m.cpp src/ssyevdx_m.cpp
+lapackf77,ssygst,src/ssygst.cpp src/ssygst_gpu.cpp src/ssygst_m.cpp
+lapackf77,ssygvd,sparse/src/slobpcg.cpp src/ssygvd.cpp src/ssygvd_m.cpp src/ssygvdx.cpp src/ssygvdx_2stage.cpp src/ssygvdx_2stage_m.cpp src/ssygvdx_m.cpp
+lapackf77,ssytf2,src/ssytrf.cpp src/ssytrf_gpu.cpp
+lapackf77,ssytrd,src/ssytrd.cpp src/ssytrd2_gpu.cpp src/ssytrd_gpu.cpp src/ssytrd_mgpu.cpp
+lapackf77,ssytrs,src/ssysv.cpp
+lapackf77,strevc,src/sgeev.cpp src/sgeev_m.cpp
+lapackf77,strevc3,src/sgeev.cpp src/sgeev_m.cpp
+lapackf77,strtri,src/sgeqrf_gpu.cpp src/strtri.cpp src/strtri_gpu.cpp
+lapackf77,zbdsqr,src/zgesvd.cpp
+lapackf77,zgebak,src/zgeev.cpp src/zgeev_m.cpp
+lapackf77,zgebal,src/zgeev.cpp src/zgeev_m.cpp
+lapackf77,zgebrd,src/zgebrd.cpp src/zgesdd.cpp src/zgesvd.cpp
+lapackf77,zgehd2,src/zgehrd.cpp src/zgehrd2.cpp src/zgehrd_m.cpp
+lapackf77,zgehrd,src/zgeev.cpp src/zgeev_m.cpp
+lapackf77,zgelqf,src/zgesdd.cpp src/zgesvd.cpp
+lapackf77,zgeqlf,src/zgeqlf.cpp
+lapackf77,zgeqrf,src/zgegqr_gpu.cpp src/zgeqp3.cpp src/zgeqrf.cpp src/zgeqrf2_gpu.cpp src/zgeqrf3_gpu.cpp src/zgeqrf_gpu.cpp src/zgeqrf_m.cpp src/zgeqrf_mgpu.cpp src/zgesdd.cpp src/zgesvd.cpp src/zhetrd_he2hb.cpp src/zhetrd_he2hb_mgpu.cpp
+lapackf77,zgerqf,src/zggrqf.cpp
+lapackf77,zgesvd,src/zgegqr_gpu.cpp
+lapackf77,zgetrf,src/zgetrf.cpp src/zgetrf2_mgpu.cpp src/zgetrf_gpu.cpp src/zgetrf_m.cpp src/zgetrf_mgpu.cpp src/zhetrf_aasen.cpp
+lapackf77,zgetrs,src/zgesv.cpp
+lapackf77,zggrqf,src/zgglse.cpp
+lapackf77,zheev,sparse/src/zlobpcg.cpp
+lapackf77,zheevd,src/zheevd.cpp src/zheevd_gpu.cpp src/zheevd_m.cpp
+lapackf77,zheevr,src/zheevr.cpp src/zheevr_gpu.cpp
+lapackf77,zheevx,src/zheevdx.cpp src/zheevdx_2stage.cpp src/zheevdx_2stage_m.cpp src/zheevdx_gpu.cpp src/zheevdx_m.cpp src/zheevx.cpp src/zheevx_gpu.cpp
+lapackf77,zhegst,src/zhegst.cpp src/zhegst_gpu.cpp src/zhegst_m.cpp
+lapackf77,zhegvd,sparse/src/zlobpcg.cpp src/zhegvd.cpp src/zhegvd_m.cpp src/zhegvdx.cpp src/zhegvdx_2stage.cpp src/zhegvdx_2stage_m.cpp src/zhegvdx_m.cpp
+lapackf77,zhetf2,src/zhetrf.cpp src/zhetrf_gpu.cpp
+lapackf77,zhetrd,src/zhetrd.cpp src/zhetrd2_gpu.cpp src/zhetrd_gpu.cpp src/zhetrd_mgpu.cpp
+lapackf77,zhetrs,src/zhesv.cpp
+lapackf77,zhseqr,src/zgeev.cpp src/zgeev_m.cpp
+lapackf77,zlacgv,src/zgelqf.cpp src/zgelqf_gpu.cpp src/zhetrf_nopiv_cpu.cpp src/zlabrd_gpu.cpp src/zlahr2.cpp src/zlahr2_m.cpp src/zlatrd.cpp src/zlatrd2.cpp src/zlatrd_mgpu.cpp
+lapackf77,zlacp2,src/zgesdd.cpp
+lapackf77,zlacpy,magmablas/blas_zbatched.cpp src/zgeev.cpp src/zgeev_m.cpp src/zgesdd.cpp src/zgesvd.cpp src/zheevd.cpp src/zheevd_m.cpp src/zheevdx.cpp src/zheevdx_2stage.cpp src/zheevdx_2stage_m.cpp src/zheevdx_gpu.cpp src/zheevdx_m.cpp src/zheevx.cpp src/zheevx_gpu.cpp src/ztrevc3.cpp src/ztrevc3_mt.cpp src/zungqr.cpp src/zungqr2.cpp src/zungqr_m.cpp
+lapackf77,zlacrm,src/zgesdd.cpp
+lapackf77,zlange,src/zcgeqrsv_gpu.cpp src/zcgesv_gpu.cpp src/zchesv_gpu.cpp src/zcposv_gpu.cpp src/zgeev.cpp src/zgeev_m.cpp src/zgerfs_nopiv_gpu.cpp src/zgesdd.cpp src/zgesvd.cpp
+lapackf77,zlanhe,src/zheevd.cpp src/zheevd_m.cpp src/zheevdx.cpp src/zheevdx_2stage.cpp src/zheevdx_2stage_m.cpp src/zheevdx_m.cpp src/zheevr.cpp src/zheevx.cpp
+lapackf77,zlaqp2,src/zgeqp3.cpp
+lapackf77,zlarcm,src/zgesdd.cpp
+lapackf77,zlarfb,src/zbulge_back.cpp src/zbulge_back_m.cpp src/zungqr.cpp src/zungqr2.cpp src/zungqr_m.cpp
+lapackf77,zlarfg,src/core_zhbtype1cb.cpp src/core_zhbtype2cb.cpp src/zlabrd_gpu.cpp src/zlahr2.cpp src/zlahr2_m.cpp src/zlaqps.cpp src/zlatrd.cpp src/zlatrd2.cpp src/zlatrd_mgpu.cpp
+lapackf77,zlarft,src/zgeqlf.cpp src/zgeqrf.cpp src/zgeqrf2_gpu.cpp src/zgeqrf3_gpu.cpp src/zgeqrf_gpu.cpp src/zgeqrf_mgpu.cpp src/zgeqrf_ooc.cpp src/zhetrd_hb2st.cpp src/zhetrd_he2hb.cpp src/zhetrd_he2hb_mgpu.cpp src/zunglq.cpp src/zungqr.cpp src/zungqr2.cpp src/zungqr_m.cpp src/zunmlq.cpp src/zunmql.cpp src/zunmql2_gpu.cpp src/zunmqr.cpp src/zunmqr2_gpu.cpp src/zunmqr_m.cpp src/zunmrq.cpp
+lapackf77,zlarfx,src/core_zhbtype2cb.cpp
+lapackf77,zlarnv,sparse/control/magma_zsolverinfo.cpp sparse/src/zidr.cpp sparse/src/zidr_merge.cpp sparse/src/zidr_strms.cpp sparse/src/zpidr.cpp sparse/src/zpidr_merge.cpp sparse/src/zpidr_strms.cpp
+lapackf77,zlascl,src/zgeev.cpp src/zgeev_m.cpp src/zgesdd.cpp src/zgesvd.cpp src/zheevd.cpp src/zheevd_m.cpp src/zheevdx.cpp src/zheevdx_2stage.cpp src/zheevdx_2stage_m.cpp src/zheevdx_m.cpp src/zheevr.cpp src/zheevx.cpp
+lapackf77,zlaset,src/zgehrd_m.cpp src/zgesdd.cpp src/zgesvd.cpp src/zlahr2_m.cpp src/ztrevc3.cpp src/ztrevc3_mt.cpp src/zunglq.cpp src/zungqr.cpp src/zungqr2.cpp src/zungqr_m.cpp
+lapackf77,zlaswp,src/zgetrf_m.cpp src/zgetrs_gpu.cpp
+lapackf77,zlatrs,src/ztrevc3.cpp
+lapackf77,zlauum,src/zlauum.cpp src/zlauum_gpu.cpp
+lapackf77,zpotrf,src/zgegqr_gpu.cpp src/zpotrf.cpp src/zpotrf3_mgpu.cpp src/zpotrf_gpu.cpp src/zpotrf_m.cpp src/zpotrf_mgpu.cpp
+lapackf77,zpotrs,src/zposv.cpp
+lapackf77,zstein,src/zheevr.cpp src/zheevr_gpu.cpp src/zheevx.cpp src/zheevx_gpu.cpp
+lapackf77,zstemr,src/zheevr.cpp src/zheevr_gpu.cpp
+lapackf77,zsteqr,src/zheevx.cpp src/zheevx_gpu.cpp src/zstedx.cpp src/zstedx_m.cpp
+lapackf77,zsyr,src/zsytrf_nopiv_cpu.cpp
+lapackf77,ztrevc,src/zgeev.cpp src/zgeev_m.cpp
+lapackf77,ztrevc3,src/zgeev.cpp src/zgeev_m.cpp
+lapackf77,ztrtri,src/zgeqrf_gpu.cpp src/ztrtri.cpp src/ztrtri_gpu.cpp
+lapackf77,zungbr,src/zgesdd.cpp src/zgesvd.cpp
+lapackf77,zunghr,src/zgeev.cpp src/zgeev_m.cpp
+lapackf77,zunglq,src/zgesdd.cpp src/zgesvd.cpp
+lapackf77,zungql,src/zungtr.cpp
+lapackf77,zungqr,src/zgesdd.cpp src/zgesvd.cpp src/zungbr.cpp src/zungqr_gpu.cpp
+lapackf77,zungtr,src/zheevx.cpp src/zheevx_gpu.cpp
+lapackf77,zunmbr,src/zgesdd.cpp src/zgesvd.cpp
+lapackf77,zunmlq,src/zunmbr.cpp src/zunmlq.cpp
+lapackf77,zunmql,src/zunmql.cpp
+lapackf77,zunmqr,src/zgels.cpp src/zgeqp3.cpp src/zgglse.cpp src/zunmbr.cpp src/zunmqr.cpp src/zunmqr_gpu.cpp src/zunmqr_m.cpp
+lapackf77,zunmrq,src/zgglse.cpp src/zggrqf.cpp src/zunmrq.cpp
+magma_cblas,cdotc,src/clatrd.cpp src/clatrd2.cpp src/clatrd_mgpu.cpp src/clatrsd.cpp src/core_clarfy.cpp
+magma_cblas,cdotu,src/clatrsd.cpp
+magma_cblas,ddot,src/core_dlarfy.cpp src/dlaqtrsd.cpp src/dlatrd.cpp src/dlatrd2.cpp src/dlatrd_mgpu.cpp
+magma_cblas,dnrm2,src/dgeev.cpp src/dgeev_m.cpp src/dgeqp3.cpp src/dlaex3.cpp src/dlaex3_m.cpp src/dlaqps.cpp
+magma_cblas,dzasum,src/zlatrsd.cpp src/ztrevc3.cpp src/ztrevc3_mt.cpp
+magma_cblas,dznrm2,src/zgeev.cpp src/zgeev_m.cpp src/zgeqp3.cpp src/zlaqps.cpp
+magma_cblas,scasum,src/clatrsd.cpp src/ctrevc3.cpp src/ctrevc3_mt.cpp
+magma_cblas,scnrm2,src/cgeev.cpp src/cgeev_m.cpp src/cgeqp3.cpp src/claqps.cpp
+magma_cblas,sdot,src/core_slarfy.cpp src/slaqtrsd.cpp src/slatrd.cpp src/slatrd2.cpp src/slatrd_mgpu.cpp
+magma_cblas,snrm2,src/sgeev.cpp src/sgeev_m.cpp src/sgeqp3.cpp src/slaex3.cpp src/slaex3_m.cpp src/slaqps.cpp
+magma_cblas,zdotc,src/core_zlarfy.cpp src/zlatrd.cpp src/zlatrd2.cpp src/zlatrd_mgpu.cpp src/zlatrsd.cpp
+magma_cblas,zdotu,src/zlatrsd.cpp
