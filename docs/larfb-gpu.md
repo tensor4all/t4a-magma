@@ -2,6 +2,12 @@
 
 The [Python test](../tools/compare_larfb.py) generates identical fixtures for two executables. The [C++ oracle](../tools/reference/runner.cpp) links [MAGMA 2.10.0](https://github.com/icl-utk-edu/magma/blob/752e63cfb102e5de7e31cb9f2e35db7ed0842be4/src/zlarfb_gemm_batched.cpp#L16-L165) in a separate process. The [Rust test caller](../tools/cuda/runner.rs) builds the repository's actual schedule with rustc and supplies the stream, cuBLAS handle, pointer arrays and storage. The Rust library needs neither CUDA nor MAGMA to build.
 
+## CUDA and ROCm boundary
+
+Both backends should use the same [Rust schedule](../src/zlarfb_gemm_batched.rs), matrix roles, layout and guard checks, failure injection at each of the three GEMM submissions, and Python numerical oracle. Keep stream and allocation APIs, BLAS enum conversion and calls to cuBLAS or hipBLAS/rocBLAS in thin backend adapters. The current adapter runs on CUDA. Validate HIP separately with the same fixtures.
+
+For future device kernels, maintain one source and isolate target-specific code where warp or wavefront behavior requires it.
+
 ## Run
 
 Use a little-endian Linux CUDA host with a working GPU, CMake, Make, curl, OpenBLAS development files, a C++17 compiler with OpenMP, Rust and Python 3. Use a clean build directory. Building the full upstream static library can take several minutes. From the checkout root on the GPU host run

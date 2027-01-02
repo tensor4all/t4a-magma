@@ -153,14 +153,19 @@ def compare(reference, adapter, folder):
         if (result.returncode <= 0 or dest.exists() or
                 f"injected failure at submission {index}" not in result.stderr.lower()):
             raise RuntimeError(f"submission {index}: {result}")
-    for runner in (reference, adapter):
-        for bad in (case, ("L", "H", 2**31, 4, 2, 1, 0, 0)):
-            source.write_bytes(b"truncated")
+    # Both cases use a tiny file. Overflow must be caught before checking its size.
+    oversized = ("L", "H", 2**31, 4, 2, 1, 0, 0)
+    source.write_bytes(b"truncated")
+    for runner, size_error, range_error in (
+        (reference, "missing or incorrectly sized input", "expected a non-negative 32-bit integer"),
+        (adapter, "incorrect fixture size", "exceeds the cuBLAS integer range"),
+    ):
+        for bad, diagnostic in ((case, size_error), (oversized, range_error)):
             dest.unlink(missing_ok=True)
             result = subprocess.run([runner, *map(str, bad), source, dest], env=env,
-                                    timeout=120, capture_output=True)
-            if result.returncode <= 0 or dest.exists():
-                raise RuntimeError(f"invalid fixture handling: {result}")
+                                    timeout=120, capture_output=True, text=True)
+            if result.returncode <= 0 or dest.exists() or diagnostic not in result.stderr:
+                raise RuntimeError(f"expected {diagnostic!r} with no output: {result}")
     print(f"{len(cases)} cases, 3 injected errors, 4 rejected inputs, max scaled errors", maxima)
 
 
